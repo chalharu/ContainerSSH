@@ -1,6 +1,6 @@
 module github.com/containerssh/containerssh
 
-go 1.18
+go 1.26.2
 
 require (
 	github.com/docker/docker v20.10.19+incompatible
